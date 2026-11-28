@@ -1,37 +1,173 @@
-<ul>
-  <li>
-    <div class="name">Idle Cooking Tycoon: Chef Game</div>
-    <div class="links">
-      <a href="https://play.google.com/store/apps/details?id=com.duralgames.worldbites">Google Play</a>
-      ·
-      <a href="/world-s-bite/">Privacy policy</a>
-    </div>
-  </li>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Android games by Dural Games. Find each game on Google Play, read its privacy policy, or contact the studio.">
+  <title>Dural Games</title>
 
-  <li>
-    <div class="name">Hexa Sort: Pixel Puzzle</div>
-    <div class="links">
-      <a href="https://play.google.com/store/apps/details?id=com.duralgames.sortrait">Google Play</a>
-      ·
-      <a href="/sortrait-privacy/">Privacy policy</a>
-    </div>
-  </li>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #12142a;
+      color: #e9ecff;
+    }
 
-  <li>
-    <div class="name">Tower Craft: Block Stack Game</div>
-    <div class="links">
-      <a href="https://play.google.com/store/apps/details?id=com.dural.towercraft">Google Play</a>
-      ·
-      <a href="/towercraft-privacy/">Privacy policy</a>
-    </div>
-  </li>
+    * {
+      box-sizing: border-box;
+    }
 
-  <li>
-    <div class="name">Prism Blast: Block Puzzle</div>
-    <div class="links">
-      <a href="https://play.google.com/store/apps/details?id=com.duralgames.prismblast">Google Play</a>
-      ·
-      <a href="/prism-blast-privacy/">Privacy policy</a>
-    </div>
-  </li>
-</ul>
+    body {
+      margin: 0;
+      padding: 48px 20px 64px;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 6vw, 2.5rem);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+    }
+
+    .tagline {
+      margin: 8px 0 36px;
+      color: #b2badf;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      color: #b2badf;
+      font-size: 1.1rem;
+    }
+
+    .games {
+      display: grid;
+      gap: 12px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .game {
+      padding: 16px 20px;
+      border: 1px solid #343a64;
+      border-radius: 12px;
+      background: #1b1e3d;
+    }
+
+    .game h3 {
+      margin: 0;
+      font-size: 1.1rem;
+      line-height: 1.4;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0 20px;
+      margin-top: 4px;
+    }
+
+    a {
+      color: #94beff;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .links a {
+      display: inline-block;
+      padding: 6px 0;
+    }
+
+    a:hover {
+      color: #c4daff;
+    }
+
+    a:focus-visible {
+      outline: 2px solid #94beff;
+      outline-offset: 4px;
+      border-radius: 2px;
+    }
+
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid #343a64;
+      color: #b2badf;
+      font-size: 0.95rem;
+    }
+
+    footer a {
+      overflow-wrap: anywhere;
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <header>
+      <h1>Dural Games</h1>
+      <p class="tagline">Independent mobile game studio.</p>
+    </header>
+
+    <section aria-labelledby="games-heading">
+      <h2 id="games-heading">Games</h2>
+
+      <ul class="games">
+        <li class="game">
+          <h3>Idle Cooking Tycoon: Chef Game</h3>
+          <div class="links">
+            <a href="https://play.google.com/store/apps/details?id=com.duralgames.worldbites"
+               aria-label="Idle Cooking Tycoon: Chef Game on Google Play">Google Play</a>
+            <a href="/world-s-bite/"
+               aria-label="Privacy policy for Idle Cooking Tycoon: Chef Game">Privacy policy</a>
+          </div>
+        </li>
+
+        <li class="game">
+          <h3>Hexa Sort: Pixel Puzzle</h3>
+          <div class="links">
+            <a href="https://play.google.com/store/apps/details?id=com.duralgames.sortrait"
+               aria-label="Hexa Sort: Pixel Puzzle on Google Play">Google Play</a>
+            <a href="/sortrait-privacy/"
+               aria-label="Privacy policy for Hexa Sort: Pixel Puzzle">Privacy policy</a>
+          </div>
+        </li>
+
+        <li class="game">
+          <h3>Tower Craft: Block Stack Game</h3>
+          <div class="links">
+            <a href="https://play.google.com/store/apps/details?id=com.dural.towercraft"
+               aria-label="Tower Craft: Block Stack Game on Google Play">Google Play</a>
+            <a href="/towercraft-privacy/"
+               aria-label="Privacy policy for Tower Craft: Block Stack Game">Privacy policy</a>
+          </div>
+        </li>
+
+        <li class="game">
+          <h3>Prism Blast: Block Puzzle</h3>
+          <div class="links">
+            <a href="https://play.google.com/store/apps/details?id=com.duralgames.prismblast"
+               aria-label="Prism Blast: Block Puzzle on Google Play">Google Play</a>
+            <a href="/prism-blast-privacy/"
+               aria-label="Privacy policy for Prism Blast: Block Puzzle">Privacy policy</a>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <footer>
+      Contact Dural Games ·
+      <a href="mailto:durallgames@gmail.com">durallgames@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
